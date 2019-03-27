@@ -49,7 +49,7 @@ To execute a command on the device, you must address the `api` variable of the c
 Functions in python are accessed in snakecase, and translated to camelcase for the javascript side.
 
 To make your life easier, you can place your script in an external file next to your `__init__.py`, called `index.js`.
-If you want to include your script inline or use a different name or path for the file you can overwrite respectively the `script` or `script_path` class variables.
+If you want to include your script inline or use a different name or path for the file you can override the `script` and `script_path` class variables.
 Use absolute paths, or python will try to resolve the path relatively to the running directory of `objection`.
 
 ## Javascript ##
